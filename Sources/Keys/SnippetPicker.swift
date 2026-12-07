@@ -20,8 +20,8 @@ final class SnippetPicker: PickerPanel<Snippet> {
 
     init() {
         super.init(title: "Snippets", placeholder: "Search snippets…",
-                   searchKey: "SnippetPicker.lastSearch",
-                   appearance: NSAppearance(named: .darkAqua))
+                   searchKey: "SnippetPicker.lastSearch")
+        dismissOnResignKey = true
         setFilter { [unowned self] query, items in
             self.fuzzyFilter(query: query, items: items)
         }
