@@ -59,7 +59,7 @@ class ConfigManager {
 
     private func createDefault() {
         let content = """
-        # Keys — https://apps.vlad.studio/keys
+        # Keys — https://vlad.studio/keys
         #
         # [remap]
         # caps_lock: f20
